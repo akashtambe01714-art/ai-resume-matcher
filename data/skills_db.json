@@ -1,0 +1,12 @@
+{
+  "skills": [
+    "python", "java", "c++", "c", "javascript", "typescript", "sql", "html", "css",
+    "machine learning", "deep learning", "nlp", "computer vision", "rag", "llm",
+    "scikit-learn", "tensorflow", "pytorch", "pandas", "numpy", "opencv",
+    "streamlit", "fastapi", "flask", "django", "react", "node.js",
+    "git", "github", "docker", "aws", "azure", "linux", "rest api",
+    "arduino", "esp32", "embedded systems", "iot", "matlab", "verilog",
+    "data analysis", "power bi", "excel", "mysql", "mongodb", "postgresql",
+    "communication", "teamwork", "problem solving", "leadership"
+  ]
+}
